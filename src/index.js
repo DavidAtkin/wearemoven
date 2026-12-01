@@ -60,13 +60,13 @@ function labelFor(key) {
 }
 
 function sanitiseSubject(value) {
-  if (typeof value !== "string") return "Website enquiry";
+  if (typeof value !== "string") return "New website enquiry (Wearemoven)";
   const s = value
     .replace(/[\u0000-\u001F\u007F]/g, " ")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 200);
-  return s || "Website enquiry";
+  return s || "New website enquiry (Wearemoven)";
 }
 
 function backUrl(request, ok) {
