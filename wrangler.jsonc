@@ -1,0 +1,15 @@
+{
+  // No wrangler config was in the repo. This name must match the existing
+  // Worker in the Cloudflare dashboard, or Workers Builds will create a new one.
+  "name": "wearemoven",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "send_email": [
+    { "name": "CONTACT_EMAIL", "destination_address": "hello@wearemoven.com" }
+  ]
+}
